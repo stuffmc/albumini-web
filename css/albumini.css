@@ -433,35 +433,34 @@
     border-radius: 18px;
 }
 
-/* iPhone Duo: the inner screen open flat with its crease, and half open like a book, each
-   half turned toward the viewer. Sizes are in cqw (percent of the device's width). */
+/* iPhone Duo: the inner screen open flat with its crease. Sizes are in cqw (percent of the
+   device's width). */
 
 .platform-duo .shot {
     width: min(420px, 80vw);
 }
 
-.duo,
-.duo-half {
+.duo {
     container-type: inline-size;
 }
 
-/* Kickstart's render of the open device is landscape. */
+/* Kickstart's render of the open device is landscape; the closed one, as tall, is portrait. */
 .platform-duo .shot:has(.duo-render) {
     width: min(640px, 88vw);
+}
+
+.platform-duo .shot:has(.duo-render.closed) {
+    width: min(325px, 45vw);
 }
 
 .duo-render img {
     filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.3));
 }
 
-.duo .screen,
-.duo-half .screen {
+.duo .screen {
     position: relative;
     border: 2.6cqw solid var(--bezel);
     box-shadow: 0 0 0 2px var(--bezel-edge), 0 18px 40px rgba(0, 0, 0, 0.22);
-}
-
-.duo .screen {
     border-radius: 8cqw;
 }
 
@@ -475,60 +474,6 @@
     width: 2cqw;
     transform: translateX(-50%);
     background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.06) 35%, rgba(255, 255, 255, 0.09) 50%, rgba(0, 0, 0, 0.06) 65%, transparent);
-}
-
-/* Padding keeps the near edges, enlarged by the perspective, inside the scrolling panel. */
-.duo-half {
-    display: flex;
-    perspective: 1400px;
-    padding: 5cqw 0;
-}
-
-.duo-half .half {
-    display: block;
-    width: 50%;
-}
-
-.duo-half .left {
-    transform-origin: right center;
-    transform: rotateY(40deg);
-}
-
-.duo-half .right {
-    transform-origin: left center;
-    transform: rotateY(-40deg);
-}
-
-.duo-half .left .screen {
-    border-right: 0;
-    border-radius: 8cqw 0 0 8cqw;
-}
-
-.duo-half .right .screen {
-    border-left: 0;
-    border-radius: 0 8cqw 8cqw 0;
-}
-
-/* Each half shows its half of the screenshot: the inner screen is 94.8cqw wide. */
-.duo-half .screen img {
-    width: 94.8cqw;
-    max-width: none;
-}
-
-.duo-half .right .screen img {
-    margin-left: -47.4cqw;
-}
-
-/* Darker toward the fold, where the halves turn away from the light. */
-.duo-half .screen::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, transparent 40%, rgba(0, 0, 0, 0.28));
-}
-
-.duo-half .right .screen::after {
-    background: linear-gradient(270deg, transparent 40%, rgba(0, 0, 0, 0.28));
 }
 
 /* Apple Watch: rounded case with a Digital Crown and side button. */
