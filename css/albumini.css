@@ -444,13 +444,13 @@
     container-type: inline-size;
 }
 
-/* Kickstart's render of the open device is landscape; the closed one, as tall, is portrait. */
+/* Apple's bezels: the open device is landscape; the closed one, as tall, is portrait. */
 .platform-duo .shot:has(.duo-render) {
     width: min(640px, 88vw);
 }
 
 .platform-duo .shot:has(.duo-render.closed) {
-    width: min(325px, 45vw);
+    width: min(328px, 45vw);
 }
 
 .duo-render img {
