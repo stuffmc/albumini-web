@@ -108,4 +108,58 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/privacy"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/privacy"/>
   </url>
+  <url>
+    <loc>https://albumini.objcgn.com/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
+  <url>
+    <loc>https://albumini.objcgn.com/de/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
+  <url>
+    <loc>https://albumini.objcgn.com/es/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
+  <url>
+    <loc>https://albumini.objcgn.com/fr/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
+  <url>
+    <loc>https://albumini.objcgn.com/it/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
+  <url>
+    <loc>https://albumini.objcgn.com/nl/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albumini.objcgn.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://albumini.objcgn.com/de/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://albumini.objcgn.com/es/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://albumini.objcgn.com/fr/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albumini.objcgn.com/it/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://albumini.objcgn.com/nl/accessibility"/>
+  </url>
 </urlset>
